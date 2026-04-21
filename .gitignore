@@ -1,0 +1,13 @@
+# Ignore WordPress core
+wp-admin/
+wp-includes/
+
+# Ignore config
+wp-config.php
+
+# Ignore uploads (optional)
+wp-content/uploads/
+
+# Node / logs (if any)
+node_modules/
+*.log
